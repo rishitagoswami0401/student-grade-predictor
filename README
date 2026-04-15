@@ -1,3 +1,6 @@
+# 🎓 Student Grade Predictor
+🚀 Live Demo: https://student-grade-predictor-n53fz3yuwry7dbawpkj9vl.streamlit.app
+
 ## 📌 Overview
 
 This project is a Machine Learning web application that predicts student grades based on academic performance and lifestyle factors.
@@ -170,9 +173,9 @@ streamlit run app.py
 
 ## 👨‍💻 Author
 
-**Your Name**
-- LinkedIn: [your LinkedIn URL]
-- GitHub: [your GitHub URL]
+**Rishita Goswami**
+- LinkedIn: www.linkedin.com/in/rishita-goswami-04937b274
+- GitHub: https://github.com/rishitagoswami0401/student-grade-predictor
 
 ---
 
